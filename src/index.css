@@ -1,0 +1,12 @@
+.list {
+    display: inline-flex;
+    flex-direction: column;
+    width: 50%;
+
+}
+
+.details {
+    display: inline-flex;
+    width: 50%;
+    flex-direction: column;
+}
